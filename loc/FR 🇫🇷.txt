@@ -1,3 +1,5 @@
-vless://c0f5dd4d-8277-4eef-b27d-b211b57676f5@104.18.125.108:443?encryption=none&type=grpc&serviceName=379cd04d96e32feabac5ed197fa65d7b&security=tls&sni=a1009.o7c4pzv.com&fp=chrome#%3E%3E%40outlineOpenKey%3A%3AFR
+vless://6cc745e3-4eb9-46c8-a4a1-85dee7b87edc@138.124.70.41:14430?encryption=none&host=138.124.70.41&path=%2Fvless&security=none&type=ws#%3E%3E%40oneclickvpnkeys%3A%3AFR
+vless://63daab7f-4ae1-4d19-af87-d2f515dd8e6a@104.18.125.108:8443?encryption=none&type=grpc&serviceName=027d3bb2e0c1cbe6d75214da2ded03f8&security=tls&sni=a1038.o7c4pzv.com&fp=chrome#%3E%3E%40outlineOpenKey%3A%3AFR
+vless://c6771b7c-2ea6-4ced-afb5-f135cf2fd585@104.18.12.225:2087?encryption=none&type=grpc&serviceName=fec91ad0c3dfc86bfc78ba69892385f9&security=tls&sni=a1040.o7c4pzv.com&fp=chrome#%3E%3E%40outlineOpenKey%3A%3AFR
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@13.36.234.11:443?insecure=1&security=tls&sni=vpn-fr-001.fastervpn.world#%3E%3E%40outlineOpenKey%3A%3AFR
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@13.36.234.11:443/?insecure=1&sni=vpn-fr-001.fastervpn.world#%3E%3E%40oneclickvpnkeys%3A%3AFR
