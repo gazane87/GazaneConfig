@@ -1,1 +1,1 @@
-vless://963A4918-A630-29DA-A873-093CDF8AD784@ancient-haze-d203.vpnetwork3567.workers.dev:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=ancient-haze-d203.vpnetwork3567.workers.dev&path=%2F&security=tls&sni=ancient-haze-d203.vpnetwork3567.workers.dev&type=ws#%3E%3E%40oneclickvpnkeys%3A%3AAT
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBZGF3ZmZGTUh5bWxhc1JiMFZPUDNIRmY3c1RHNXNKeA%3D%3D@152.53.1.57:8388#%3E%3E%40v2rayngvpn%3A%3AAT
