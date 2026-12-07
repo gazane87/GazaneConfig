@@ -1,1 +1,0 @@
-vless://2268adb8-613b-42ec-85d4-abc53051517b@103.246.248.3:443?fp=firefox&security=tls&sni=pl.slopworks.co.uk&type=tcp#%3E%3E%40hope_net%3A%3APL
