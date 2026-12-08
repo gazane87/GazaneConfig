@@ -1,0 +1,2 @@
+vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@dl.plumstatic.com:443?path=%2Fws&security=tls&encryption=none&fp=chrome&type=ws&allowInsecure=0&sni=dl.plumstatic.com#%3E%3E%40v2rayngvpn%3A%3ALV
+vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@s3.plumstatic.com:443?path=%2Fws&security=tls&encryption=none&type=ws&allowInsecure=0&sni=s3.plumstatic.com#%3E%3E%40v2rayngvpn%3A%3ALV
