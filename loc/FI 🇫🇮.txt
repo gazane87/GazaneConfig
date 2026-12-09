@@ -1,7 +1,1 @@
-vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.224:8010?encryption=none&fp=firefox&host=fi1.detectivegame.world&mode=auto&path=%2Fxh&security=tls&sni=fi1.detectivegame.world&type=xhttp#%3E%3E%40oneclickvpnkeys%3A%3AFI
 vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.253:8010?mode=auto&path=%2Fxh&security=tls&encryption=none&insecure=0&host=fi2.detectivegame.world&fp=firefox&type=xhttp&allowInsecure=0&sni=fi2.detectivegame.world#%3E%3E%40configV2rayNG%3A%3AFI
-vless://43875cea-4940-4e9c-8362-b3858171968f@fi1.detectivegame.world:8010?path=%2Fxh&security=tls&alpn=h2&encryption=none&host=fi1.detectivegame.world&fp=chrome&type=xhttp&allowInsecure=0&sni=fi1.detectivegame.world#%3E%3E%40v2rayngvpn%3A%3AFI
-vless://59b0d30e-9b29-4fda-a35c-b2901ec32db7@45.144.234.157:14430?encryption=none&path=%2Fvless&security=none&type=ws#%3E%3E%40oneclickvpnkeys%3A%3AFI
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.198:8443?encryption=none&flow=xtls-rprx-vision&fp=edge&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp#%3E%3E%40oneclickvpnkeys%3A%3AFI
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.205:8443?security=tls&encryption=none&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#%3E%3E%40v2rayngvpn%3A%3AFI
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.197:8443?encryption=none&flow=xtls-rprx-vision&fp=edge&security=tls&sni=6b128932-v4.cervantes.org.uk&type=raw#%3E%3E%40outlineOpenKey%3A%3AFI

@@ -1,1 +1,1 @@
-trojan://h8dhLh-35rDZgGLgWpDQsZXQ1FUR0vHR@151.115.101.137:443?type=tcp&security=tls&sni=static.24ip.me#%3E%3E%40outlineOpenKey%3A%3APL
+vless://697becba-665a-4d3b-9bc3-984599dd2d5c@pl.alderfield.apruxdomain.xyz:8443?encryption=none&security=reality&type=grpc&sni=chatgpt.com&fp=firefox&pbk=Umqbg3f1qFqMxff2QtGUdZ5EyV_uEJ79hVmgR5v_wzE&serviceName=api&mode=gun#%3E%3E%40outlineOpenKey%3A%3APL
