@@ -1,0 +1,2 @@
+vless://68512eac-cd53-4de3-8d1e-08f6e04af1a9@13.140.56.100:14430?encryption=none&host=13.140.56.100&path=%2Fvless&security=none&type=ws#%3E%3E%40oneclickvpnkeys%3A%3AIN
+vless://cb37b50d-6568-0003-a138-793bc34e02ca@93.152.217.175:443?path=%2Fmedia%2Fws%2F&security=tls&encryption=none&insecure=0&fp=firefox&type=ws&allowInsecure=0&sni=insightfailover.ratethatrestaurant.org#%3E%3E%40configV2rayNG%3A%3AIN
