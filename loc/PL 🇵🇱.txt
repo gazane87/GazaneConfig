@@ -1,1 +1,2 @@
 vless://697becba-665a-4d3b-9bc3-984599dd2d5c@pl.alderfield.apruxdomain.xyz:8443?encryption=none&security=reality&type=grpc&sni=chatgpt.com&fp=firefox&pbk=Umqbg3f1qFqMxff2QtGUdZ5EyV_uEJ79hVmgR5v_wzE&serviceName=api&mode=gun#%3E%3E%40outlineOpenKey%3A%3APL
+vless://7eade002-2405-43cd-8702-7c17e78ecbf7@45.198.0.244:443?encryption=none&security=reality&sni=dl.google.com&fp=chrome&pbk=FiuQgYIDbCD-XwIkJSRNRmzUAlxx2rhfeYgTQlE9mX4&type=grpc&mode=gun&authority=&serviceName=grpc#%3E%3E%40sorenab2%3A%3APL
