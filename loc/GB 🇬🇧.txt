@@ -1,6 +1,7 @@
 vless://7ac9ebfc-2c32-4087-ab11-8728d2b004f9@109.248.59.57:9444?security=reality&encryption=none&pbk=htINA4Zb6S3P27PI8IJDwIm9FvB9ooasZY7sKLFdmRY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.samsung.com&sid=4d5a8177213c0979#%3E%3E%40configV2rayNG%3A%3AGB
-hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.56:443/?sni=edge1.oneokser.com#%3E%3E%40oneclickvpnkeys%3A%3AGB
 hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.59:443/?sni=proxy.oneokser.com#%3E%3E%40oneclickvpnkeys%3A%3AGB
-hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.60:443/?sni=cache.oneokser.com#%3E%3E%40oneclickvpnkeys%3A%3AGB
 hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.53:443/?sni=us.oneokser.com#%3E%3E%40oneclickvpnkeys%3A%3AGB
+hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.56:443/?sni=edge1.oneokser.com#%3E%3E%40oneclickvpnkeys%3A%3AGB
+hy2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.56:443?sni=edge1.oneokser.com#%3E%3E%40outlineOpenKey%3A%3AGB
+hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.60:443/?sni=cache.oneokser.com#%3E%3E%40oneclickvpnkeys%3A%3AGB
 hysteria2://BAB6yev8LDJAh6sRhyjSsAT5eXMt_bfsZ6CAM_bHTxPhLXnZRIYIGaq3RLHA9yOceCA@hy2.u-xo.ru:25443/?sni=hy2.u-xo.ru#%3E%3E%40oneclickvpnkeys%3A%3AGB
