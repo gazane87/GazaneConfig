@@ -1,2 +1,2 @@
 vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@196.240.6.122:443?mode=auto&path=%2Flv&security=tls&encryption=none&insecure=0&fp=firefox&type=xhttp&allowInsecure=0&sni=96c7d0b7.ferrin.uk#%3E%3E%40configV2rayNG%3A%3ALV
-vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@196.240.5.25:443?path=%2Flv&security=tls&alpn=h2&encryption=none&fp=firefox&type=xhttp&allowInsecure=0&sni=96c7d0b7.ferrin.uk#%3E%3E%40v2rayngvpn%3A%3ALV
+vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@196.240.5.25:443?alpn=h2&encryption=none&fp=chrome&mode=auto&path=%2Flv&security=tls&sni=96c7d0b7.ferrin.uk&type=xhttp#%3E%3E%40oneclickvpnkeys%3A%3ALV

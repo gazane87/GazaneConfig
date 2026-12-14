@@ -1,3 +1,4 @@
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTotVzJCNWFJY2tJU0pwTUJNei1OYVR3@172.237.73.233:1081#%3E%3E%40configV2rayNG%3A%3ASG
 trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click#%3E%3E%40oneclickvpnkeys%3A%3ASG
 hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net&alpn=h3#%3E%3E%40outlineOpenKey%3A%3ASG
 hysteria2://f87376e17da040ed04c9665ce8972930@138.2.73.238:50160/?insecure=1&sni=138.2.73.238#%3E%3E%40oneclickvpnkeys%3A%3ASG
