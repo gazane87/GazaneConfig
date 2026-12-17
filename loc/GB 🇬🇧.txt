@@ -1,2 +1,1 @@
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp%2BNEhULH1iQ0BoZWlSYWk@67.159.56.5:8388#%3E%3E%40v2ray1_ng%3A%3AGB
-vless://7fea49de-12e9-4a44-adf9-a3ada7ad0cfb@lnd.onlysima.com:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=b37GrLGzRXFdfchR788vCQHIe4bFPgH0TWgsRWXDUm4&security=reality&sni=lnd.onlysima.com&type=tcp#%3E%3E%40oneclickvpnkeys%3A%3AGB
