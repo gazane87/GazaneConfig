@@ -1,14 +1,10 @@
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpER2p0VjYzYVBXM0U%3D@67.220.73.247:443#%3E%3E%40V2ry_Proxy%3A%3AUS
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpEWlJ5NFEzUUgwalVHZktGbDJqRENa@138.197.89.234:28960#%3E%3E%40free1ss%3A%3AUS
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpUeVdJeTZwYWlGVVg@38.99.82.34:443#%3E%3E%40configV2rayNG%3A%3AUS
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.215.132.9:19999#%3E%3E%40V2rayNG3%3A%3AUS
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.106.183.189:19999#%3E%3E%40prrofile_purple%3A%3AUS
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.154.136.233:19999#%3E%3E%40flyv2ray%3A%3AUS
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.91.101.15:19999#%3E%3E%40v2rayNG_Matsuri%3A%3AUS
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@67.220.74.42:19999#%3E%3E%40flyv2ray%3A%3AUS
 ss://YWVzLTI1Ni1nY206cEtFVzhKUEJ5VFZUTHRN@15.204.247.244:443#%3E%3E%40V2ry_Proxy%3A%3AUS
 trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?sni=107.174.218.92&type=tcp#%3E%3E%40VmessProtocol%3A%3AUS
-vless://14c80e0e-f7ce-4991-94fc-99a1db4a9b1e@159.89.87.21:28190?security=reality&alpn=http%2F1.1&encryption=none&pbk=ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=aws.amazon.com#%3E%3E%40VmessProtocol%3A%3AUS
-vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@15.204.97.216:23576?encryption=none&flow=xtls-rprx-vision&fp=&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&security=reality&sid=01&sni=fuck.rkn&type=tcp#%3E%3E%40oneclickvpnkeys%3A%3AUS
-hysteria2://0b396097d052915ef304b40d2bda6a2d@179.254.94.184:8443/?insecure=1&sni=www.bing.com#%3E%3E%40outlineOpenKey%3A%3AUS
+vless://b538377e-c372-414d-bd02-becfed21852f@185.16.110.62:443?path=%2FusiHjIz&security=tls&encryption=none&insecure=0&host=shazam.wbciran.com&fp=chrome&type=ws&allowInsecure=0&sni=shazam.wbciran.com#%3E%3E%40V2ry_Proxy%3A%3AUS
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@3.16.50.88:443?sni=off&insecure=1#%3E%3E%40outlineOpenKey%3A%3AUS

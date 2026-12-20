@@ -1,2 +1,1 @@
 trojan://UX82473651@inviting-serval.otter826.click:443?mux=1&allowInsecure=1&sni=inviting-serval.otter826.click#%3E%3E%40outlineOpenKey%3A%3AAU
-trojan://UX82473651@liked-doe.otter826.click:443?mux=1&allowInsecure=1&sni=liked-doe.otter826.click#%3E%3E%40outlineOpenKey%3A%3AAU
