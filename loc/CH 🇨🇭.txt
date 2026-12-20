@@ -1,4 +1,2 @@
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.166.88.189:19999#%3E%3E%40EliV2ray%3A%3ACH
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@82.153.233.63:19999#%3E%3E%40VmessProtocol%3A%3ACH
-vless://43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8010?alpn=h2&encryption=none&fp=firefox&host=ch3.skskks.top&mode=auto&path=%2Fxh&security=tls&sni=ch3.skskks.top&type=xhttp#%3E%3E%40oneclickvpnkeys%3A%3ACH
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.166.88.174:19999#%3E%3E%40flyv2ray%3A%3ACH
 vless://538193f3-8f09-483f-9a0c-4ee2b2af9d0e@172.67.159.162:443?path=%2Fl33tLhx0SFASG4l9FERJ1g&security=tls&encryption=none&insecure=0&host=abibas.nl.eu.org&fp=chrome&type=ws&allowInsecure=0&sni=abibas.nl.eu.org#%3E%3E%40configV2rayNG%3A%3ACH

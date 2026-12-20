@@ -1,1 +1,0 @@
-vless://7b7eb5c3-dc0c-4003-ac34-1aabea0cbe30@5b1884b0c7.xorvia.ir:443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=f75264.qevdul.ir#%3E%3E%40configV2rayNG%3A%3ASE
