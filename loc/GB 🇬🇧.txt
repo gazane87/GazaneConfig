@@ -1,1 +1,2 @@
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp%2BNEhULH1iQ0BoZWlSYWk@67.159.56.5:8388#%3E%3E%40v2ray1_ng%3A%3AGB
+vless://fda89998-7e9a-4494-857a-cd0d00661b58@91.196.163.185:443?path=%2Fcdn-cgi%2Fws&security=tls&encryption=none&insecure=0&host=uk1.connectsuite.org&type=ws&allowInsecure=0&sni=uk1.connectsuite.org#%3E%3E%40configV2rayNG%3A%3AGB
