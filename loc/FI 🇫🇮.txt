@@ -1,2 +1,2 @@
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp4bmNWN3U3STlkNFJIMjJ0R3ZfY2lzaml0WGV6ODAwMw==@13.140.198.99:7341#%3E%3E%40v2nodes%3A%3AFI
 vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.253:8010?mode=auto&path=%2Fxh&security=tls&encryption=none&insecure=0&host=fi2.detectivegame.world&fp=chrome&type=xhttp&allowInsecure=0&sni=fi2.detectivegame.world#%3E%3E%40configV2rayNG%3A%3AFI
-hysteria2://f6808c61-2b23-4285-aec6-9bb2f74dc6dd@92.42.102.225:443/?insecure=1&sni=fn.acekai.ru#%3E%3E%40oneclickvpnkeys%3A%3AFI
