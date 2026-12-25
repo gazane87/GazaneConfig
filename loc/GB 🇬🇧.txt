@@ -1,2 +1,4 @@
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp%2BNEhULH1iQ0BoZWlSYWk@67.159.56.5:8388#%3E%3E%40v2ray1_ng%3A%3AGB
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.99.190.209:19999#%3E%3E%40outline_vpn%3A%3AGB
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.99.190.225:19999#%3E%3E%40VmessProtocol%3A%3AGB
 vless://50dbb011-4bed-4354-b657-eb464aea0a05@aws4873-91dd.ir-learn.com:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dqsjvsuzh7tr36o8vl73a4fd8s5el137j6j78n5e04ii7rkfuzq68npefs7w12gzx&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws4873-91dd.ir-learn.com#%3E%3E%40outline_vpn%3A%3AGB
