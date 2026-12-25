@@ -1,0 +1,1 @@
+vless://8ebb90ec-bc3e-4a67-b230-040cb9fd2229@aws23-5f99.ir-learn.com:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dzeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu&security=tls&alpn=http%2F1.1&encryption=none&fp=chrome&type=ws&allowInsecure=0&sni=aws23-5f99.ir-learn.com#%3E%3E%40v2rayngvpn%3A%3AIE
