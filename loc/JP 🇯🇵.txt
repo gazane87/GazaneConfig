@@ -1,0 +1,2 @@
+vless://8344360f-0349-4784-a19f-33fd92e89389@172.64.80.1:443?mode=gun&security=tls&encryption=none&insecure=0&fp=firefox&type=grpc&serviceName=v3-direct&allowInsecure=0&sni=sync.2ml.bid#%3E%3E%40configV2rayNG%3A%3AJP
+hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443/?insecure=1&sni=bing.com#%3E%3E%40oneclickvpnkeys%3A%3AJP

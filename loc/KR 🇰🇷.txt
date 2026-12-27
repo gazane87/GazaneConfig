@@ -1,0 +1,2 @@
+vless://27c5483f-17f4-48ae-9a04-def53d88440d@152.69.226.63:25555?encryption=none&type=ws&host=152.69.226.63&path=/&packetEncoding=xudp#%3E%3E%40ShadowsocksM%3A%3AKR
+hysteria2://1671a252e2a97dc2bda4e515475931da@132.226.226.189:50160/?insecure=1&sni=www.bing.com#%3E%3E%40oneclickvpnkeys%3A%3AKR
