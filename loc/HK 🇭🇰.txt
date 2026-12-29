@@ -1,3 +1,1 @@
-vless://E236E279-7C1B-4A20-9AD6-DA0E067D0282@prem-n1.go-cdn.dev:34038?allowInsecure=1&sni=prem.pythoncdn.com&flow=xtls-rprx-vision&fp=chrome&security=tls#%3E%3E%40v2nodes%3A%3AHK
-vless://E236E279-7C1B-4A20-9AD6-DA0E067D0495@prem-n1.go-cdn.dev:34038?allowInsecure=1&sni=prem.pythoncdn.com&flow=xtls-rprx-vision-udp443&fp=chrome&security=tls#%3E%3E%40v2nodes%3A%3AHK
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.54:443/?insecure=1&sni=vpn-hk-004.fastervpn.world#%3E%3E%40oneclickvpnkeys%3A%3AHK
