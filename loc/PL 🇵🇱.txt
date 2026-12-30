@@ -1,1 +1,0 @@
-vless://bf52369e-108b-424a-b8fb-d6fd92bfd50f@80.47.13.5:8443?alpn=http%2F1.1&encryption=none&fp=firefox&host=pl01.importmsk.org&path=%2Fapi%2Fv2%2Fstream&security=tls&sni=pl01.importmsk.org&type=ws#%3E%3E%40oneclickvpnkeys%3A%3APL
