@@ -1,2 +1,1 @@
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpOYnY0NnpldXJ5TVFtTm9T@20.234.5.213:443#%3E%3E%40freeland8%3A%3AIE
-vless://3ef6bee2-dfba-4f2f-8248-885178ac17e4@63.33.112.153:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv&security=tls&sni=aws95-03d6.ir-learn.com&type=ws#%3E%3E%40oneclickvpnkeys%3A%3AIE

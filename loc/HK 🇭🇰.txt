@@ -1,3 +1,2 @@
 vless://c190fa36-269d-4de8-9a34-79125242f061@202.85.53.7:48826?path=%2F%3Fed&security=none&encryption=none&host=202.85.53.7&type=ws#%3E%3E%40flyv2ray%3A%3AHK
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.89:443/?insecure=1&sni=https%3A%2F%2Ft.me%2Fclashv8%F0%9F%87%A8%F0%9F%87%B3#%3E%3E%40oneclickvpnkeys%3A%3AHK
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.54:443/?insecure=1&sni=vpn-hk-004.fastervpn.world#%3E%3E%40oneclickvpnkeys%3A%3AHK
