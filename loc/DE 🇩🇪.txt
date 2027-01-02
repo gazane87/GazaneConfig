@@ -1,13 +1,5 @@
-ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206MlBxMjJ4NGtDd01xVURkWXR0cnUyR0YyZkFPNFJxNkJRWmNGVGw0RmErND0%3D@dc.goharirad.sbs:55315#%3E%3E%40v2rayngvpn%3A%3ADE
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@152.233.20.235:19999#%3E%3E%40v2nodes%3A%3ADE
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@193.108.118.102:19999#%3E%3E%40outline_vpn%3A%3ADE
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@57.129.76.107:19999#%3E%3E%40outline_vpn%3A%3ADE
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.141.103:19999#%3E%3E%40mehrosaboran%3A%3ADE
-trojan://hgjkkjk66-vpnjantit.com@be1.vpnjantit.com:8443#%3E%3E%40oneclickvpnkeys%3A%3ADE
-vless://67289a8d-0af5-40cb-84ba-8574bf65650e@de-tube-03.wl-hub.stre4m.net:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sni=mother-earth.fyi&type=tcp#%3E%3E%40oneclickvpnkeys%3A%3ADE
-vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@103.27.157.212:8443?alpn=h2%2Chttp%2F1.1&encryption=none&fp=firefox&mode=packet-up&path=%2Fconnect&security=tls&sni=de1.relaysurf.icu&type=xhttp#%3E%3E%40oneclickvpnkeys%3A%3ADE
-vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@103.27.157.217:8443?alpn=h2%2Chttp%2F1.1&encryption=none&host=103.27.157.217&mode=packet-up&path=%2Fconnect&security=tls&sni=de2.relayhub.icu&type=xhttp#%3E%3E%40oneclickvpnkeys%3A%3ADE
-vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@103.27.157.226:8443?alpn=h2%2Chttp%2F1.1&encryption=none&fp=chrome&host=103.27.157.226&mode=packet-up&path=%2Fconnect&security=tls&sni=de3.relaysurf.icu&type=xhttp#%3E%3E%40oneclickvpnkeys%3A%3ADE
-vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@103.27.157.221:8443?alpn=h2%2Chttp%2F1.1&encryption=none&fp=chrome&mode=packet-up&path=%2Fconnect&security=tls&sni=de2.relayhub.icu&type=xhttp#%3E%3E%40oneclickvpnkeys%3A%3ADE
-vless://800a232e-97a0-4025-a3ab-afe7636ccacb@172.217.117.24:443?allowInsecure=1&alpn=http%2F1.1&encryption=none&fp=chrome&host=tm-google-cloud-260151848748.europe-west3.run.app&path=%2F&security=tls&sni=play.google.com&type=ws#%3E%3E%40oneclickvpnkeys%3A%3ADE
-vless://a5842ead-4a3a-48fb-8bf8-40b8cabcb948@3.69.57.134:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dzemhofvjubbzw8zsu0wop3u9df4r1mx7vl4j9cnirq7tw5p5rxu3jr9fofo0dykg&security=tls&sni=aws100-e525.ir-learn.com&type=ws#%3E%3E%40oneclickvpnkeys%3A%3ADE
+vless://fd2b9390-a192-416b-a5aa-d36032109cb3@cdn.id.supercell.com:443?path=%2Fddeb189f4c124344a2023128&security=tls&alpn=http%2F1.1&encryption=none&host=d2h008me94llq4.cloudfront.net&fp=hellochrome_120&type=ws&allowInsecure=0&sni=d2h008me94llq4.cloudfront.net#%3E%3E%40v2rayngvpn%3A%3ADE
 hysteria2://f50c6965-df53-46fb-8015-bb7633af6835@45.132.245.195:57733/?insecure=1&sni=qq.edgeo.site#%3E%3E%40oneclickvpnkeys%3A%3ADE
