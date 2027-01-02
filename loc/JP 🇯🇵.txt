@@ -1,1 +1,2 @@
-hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443/?insecure=1&sni=bing.com#%3E%3E%40oneclickvpnkeys%3A%3AJP
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp6Zkl6WjhyYTJxRFhHdTlMdGhSMXVB@jp.sth-outline.giize.com:1081#%3E%3E%40VmessProtocol%3A%3AJP
+vless://cc3e05f7-7971-4e82-bf03-f02feee5bb56@43.167.222.161:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=mXhU1DPXD32ff2fenSVr87c-SvWcbXgdaPNVoNMT8AY&security=reality&sid=0123456789abcdef&sni=www.cloudflare.com&type=tcp#%3E%3E%40VmessProtocol%3A%3AJP
